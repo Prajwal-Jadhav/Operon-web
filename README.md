@@ -1,3 +1,15 @@
+<<<<<<< HEAD
+# Operon Website
+
+A TanStack Start showcase for the OPERON business platform.
+
+## Development
+
+```sh
+bun install
+bun run dev
+```
+=======
 # OPERON
 
 ### One Platform. Multiple Possibilities.
@@ -33,3 +45,4 @@ To create a unified digital ecosystem where multiple capabilities come together 
 
 **OPERON**  
 Imagine. Innovate. Transform.
+>>>>>>> 08e949de81e81f8ae4396b62cfc6802eaefad34c
